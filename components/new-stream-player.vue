@@ -4,7 +4,7 @@ import {
   Player, PlayerEvent,
   SourceController,
   SpinnerThreeBounce,
-  Telemetry,
+  PlaybackStats,
   type TelemetryRecord,
 } from "@gcorevideo/player";
 
@@ -13,7 +13,7 @@ import { TvIcon, SignalIcon, SignalSlashIcon } from "@heroicons/vue/24/outline";
 Player.registerPlugin(ErrorScreen);
 Player.registerPlugin(SourceController);
 Player.registerPlugin(SpinnerThreeBounce);
-Player.registerPlugin(Telemetry);
+Player.registerPlugin(PlaybackStats);
 
 const container = ref<HTMLDivElement>();
 const playing = ref(false);

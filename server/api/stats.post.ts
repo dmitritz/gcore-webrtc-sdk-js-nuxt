@@ -1,4 +1,3 @@
-import { TelemetryEvent } from '@gcorevideo/player'
 import { consola } from 'consola'
 import ms from 'ms'
 import { z } from 'zod'
