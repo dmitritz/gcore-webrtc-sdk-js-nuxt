@@ -38,6 +38,6 @@
     "vitest": "^5.1.2"
   },
   "optionalDependencies": {
-    "@rolldown/binding-android-arm64": "^1.5.0"
+    "@rolldown/binding-android-arm64": "^1.5.1"
   }
 }
